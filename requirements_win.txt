@@ -2,6 +2,7 @@ ffmpeg-python
 omegaconf
 onnx
 numpy
+scipy
 opencv-python
 gradio
 scikit-image

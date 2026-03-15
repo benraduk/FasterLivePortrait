@@ -3,6 +3,7 @@ omegaconf
 onnx
 pycuda
 numpy
+scipy
 opencv-python
 gradio
 scikit-image
